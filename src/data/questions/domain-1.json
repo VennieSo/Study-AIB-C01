@@ -1527,36 +1527,6 @@
       "explanation": "A: Checking that a certificate is current and issued by an accredited body is sensible, and an unfamiliar certification body makes it tempting. But a valid certificate only covers the management system within its stated scope, and an organization is not certified by association. Accepting it for the whole bid assumes that a business bought after the certificate was issued is covered, which the checks in this option do not show.\n\nB: ISO/IEC 27001 is an information security management standard. Protecting donors' health answers matters, but a 27001 audit does not examine how the supplier manages AI risks such as model behaviour, impact on individuals or monitoring, which is what the policy asks to see audited.\n\nC: ISO/IEC 42001 certification shows that an independent auditor has examined an organization's AI management system, and the certificate states the scope that audit covered. The certificate was issued before the vendor bought the business that builds and runs the scheduling product, and that business still operates separately. Reading the scope statement shows whether its AI work was inside the audited system, which decides whether the certificate meets the policy for this bid.\n\nD: Any ISO/IEC 42001 certificate is for a management system, not for a product as such, so a new certificate would still be an audit of how the vendor manages AI. The first step is to read the existing certificate's scope; if the scheduling business is outside it, the vendor can extend its audited system to cover it, rather than the service imposing a new certificate it may not need."
     },
     {
-      "id": "gen-2026-11-21-g-02",
-      "domainId": "domain-1",
-      "taskId": "1.2",
-      "skillId": "1.2.4",
-      "type": "single",
-      "text": "A pharmacy chain with 900 staff publishes a register of AI tools on its intranet. Each tool is listed as approved, blocked or under evaluation. A security review of the register finds:\n\n- Four tools are approved, six are blocked and eleven are under evaluation; the oldest under-evaluation entries were added ten months ago.\n- Network logs show daily use of two under-evaluation tools, including by pharmacists drafting medicine leaflets for patients.\n- In a staff survey, most respondents said they understood that under-evaluation tools may be used as long as no patient names are entered.\n- One security analyst reviews tool requests alongside other duties.\n\nThe chief pharmacist proposes blocking every under-evaluation tool on the network until its review is finished.\n\nWhat should the chain do?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Block all under-evaluation tools on the network until each review is finished, and tell staff which approved tools to use in the meantime."
-        },
-        {
-          "id": "B",
-          "text": "Define in the register, with immediate effect, what each status permits, including who may use under-evaluation tools and with what data."
-        },
-        {
-          "id": "C",
-          "text": "Add a second analyst to the review work so that all eleven under-evaluation tools are approved or blocked within the next quarter."
-        },
-        {
-          "id": "D",
-          "text": "Remind all staff that under-evaluation tools must not be used with patient information, and move every entry older than six months to blocked."
-        }
-      ],
-      "correctOptionIds": [
-        "B"
-      ],
-      "explanation": "A: Blocking is the cautious reflex after seeing patient leaflets drafted with unreviewed tools. But with a ten-month queue it would cut staff off from eleven tools for an unknown time, and outright bans tend to push people toward personal devices and consumer apps, where the chain sees nothing. It also leaves the status itself undefined for every future entry.\n\nB: A classification only reduces shadow AI if staff read it the way it is meant. The survey shows they read 'under evaluation' as permission with a self-chosen data rule. Defining each status, with immediate effect, can stop the leaflet drafting at once: the chain can state that an under-evaluation tool may be used only by named pilot users, with no patient-related content, or not at all. It does this without banning every tool in the queue, so a governed route stays open and future entries carry the same clear meaning.\n\nC: A single part-time reviewer is a real bottleneck, and more capacity would shorten the queue. But while reviews continue, staff would still treat the eleven entries as usable on their own terms, and every new request would land in the same undefined status.\n\nD: A reminder and an age limit respond to both the survey and the old entries, but the reminder still leaves each person to judge what counts as patient information and lets unreviewed tools keep drafting patient leaflets, and blocking by age makes decisions on how long a review has taken rather than on what is known about each tool. The status still has no defined meaning for the tools that remain."
-    },
-    {
       "id": "gen-2026-11-21-h-01",
       "domainId": "domain-1",
       "taskId": "1.2",
@@ -1705,6 +1675,66 @@
         "C"
       ],
       "explanation": "A: A wider filter closes one route to one tool, but it treats the use as deliberate rule-breaking. The biostatisticians checked the source they trust, and that source told them the tool was fine. While a second list keeps giving its own answers, staff will keep choosing tools the register blocks, on personal devices or with tools the filter does not know about. Blocking supports a classification; it does not replace a clear one.\n\nB: The policy course explains rules, but staff already passed it and still followed their group's page, because the page answers the everyday question of which tool to use. Training about one blocked tool does not stop the next conflict between the two lists, and it leaves staff with two sources that disagree.\n\nC: Shadow AI falls when every employee can find one trusted answer to whether a tool is allowed. Here two lists give conflicting answers, and staff follow the one closer to their work. Making the register the only place where a tool's status is set, and pointing the group's page at it, removes the conflict while keeping the examples and tips that make the page useful.\n\nD: Quarterly reconciliation keeps two lists that each claim to classify tools, so they will drift apart between checks, and staff will still treat the group's page as the authority. For up to three months at a time, a tool the register blocks can still appear as recommended. A single source of status avoids the drift instead of correcting it afterward."
+    },
+    {
+      "id": "gen-2026-11-30-b-01",
+      "domainId": "domain-1",
+      "taskId": "1.2",
+      "skillId": "1.2.2",
+      "type": "single",
+      "text": "A property manager wants to automate how it handles tenants' repair requests, which arrive as free-text messages. For each request, the solution must read the lease and warranty records, judge whether a contractor is needed, make the booking and tell the tenant what will happen. Lease terms differ from one property to another. Staff will review outcomes only.\n\nWhich type of solution meets this requirement?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A conversational assistant that answers questions from tenants and staff by using the lease and warranty records."
+        },
+        {
+          "id": "B",
+          "text": "A rule-based workflow that books a contractor automatically whenever a message contains certain keywords."
+        },
+        {
+          "id": "C",
+          "text": "An AI agent that works out the steps for each request and calls the company's systems to complete them."
+        },
+        {
+          "id": "D",
+          "text": "A predictive model that scores each message and sends the high-scoring ones straight to the scheduling system."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "explanation": "A: A conversational assistant interprets a question and returns an answer. A person must then make the booking and contact the tenant, so staff stay involved in every request. The distinction that matters is between answering and acting.\n\nB: A rule-based workflow does act without a person, but it follows fixed rules. Free-text messages and lease terms that differ by property need interpretation for each request, and keyword rules cannot check a warranty or decide what a particular lease covers.\n\nC: An agent breaks a goal into steps and works through them without a person directing each one, and it uses tools to take action in other systems. Reading the records, deciding, booking and notifying is a multi-step process across systems. When such a process must finish without a person approving each step, only an agent satisfies the requirement.\n\nD: A predictive model produces a score. Passing high scores to the scheduling system automates one action, but the model does not read the lease or warranty for the request, and it does not tell the tenant anything. The rest of the work stays with staff."
+    },
+    {
+      "id": "gen-2026-11-30-b-02",
+      "domainId": "domain-1",
+      "taskId": "1.2",
+      "skillId": "1.2.3",
+      "type": "single",
+      "text": "An insurer uses a machine learning (ML) model to choose which claims to pay without manual review. A review at launch found similar fast-payment rates for urban and rural customers. One year later, the types and sizes of claims from both areas are much as they were, and overall accuracy against confirmed outcomes is within its target. However, rural customers' claims are now chosen for fast payment far less often.\n\nWhich type of drift does this finding show?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Drift in output quality, because fewer fast-payment decisions are now made for one part of the customer base."
+        },
+        {
+          "id": "B",
+          "text": "Drift in bias, because a property that was checked at launch no longer holds a year later."
+        },
+        {
+          "id": "C",
+          "text": "Drift in the incoming data, because the live claims no longer resemble the claims used in training."
+        },
+        {
+          "id": "D",
+          "text": "Drift in which factors carry the decision, because the model now relies on different inputs than before."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "explanation": "A: Drift in output quality is a decline in the model's accuracy against known correct answers. It is measured for the model as a whole, and accuracy here is within its target. A difference in how often two groups receive a result is a different kind of deviation.\n\nB: Drift in bias means that the model's behavior across groups changes over time, so a system that was assessed as fair at launch no longer is. The fast-payment rates were similar for urban and rural customers at launch and are not similar now, although the claims themselves are much the same. This is why fairness is a monitored property and not a one-time sign-off.\n\nC: Drift in the incoming data means that the statistical shape of live inputs has moved away from the training data. The types and sizes of claims are much as they were, and the finding compares results for two groups. It does not compare live inputs with the training baseline.\n\nD: This kind of drift means that the relative influence of the inputs has shifted. It may be part of the cause, but the finding does not measure which inputs drive the decisions. It measures a difference in results between groups."
     }
   ]
 }

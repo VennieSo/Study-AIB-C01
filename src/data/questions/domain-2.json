@@ -1565,6 +1565,96 @@
         "A"
       ],
       "explanation": "A: A transition's cost case must cover everything the current process does, not only the task being automated. The outsourcing fee pays for matching and also for about a fifth of the firm's hours spent on supplier calls and chasing missing order numbers. The AI service only reads and matches invoices, so that work would come back to the company's own staff. Leaving it out overstates the savings, and the approval decision depends on the full comparison.\n\nB: With consumption-based pricing, the service is charged for the tokens it processes, so the cost of each invoice is much the same in a busy week as in a quiet one. Peaks change when money is spent, not the monthly total for 40,000 invoices. The gap in the business case is work the service does not do at all, which no token estimate will show.\n\nC: A parallel run protects continuity during a cutover, but giving notice now commits the company before it knows whether the transition saves money. Paying both suppliers for six months also adds cost to a case that already leaves out part of the work. The comparison should be corrected before notice is given.\n\nD: Duplicate supplier records are a data-quality problem in the current process as well, and the test already showed the service matching at the outsourcing firm's rate. Cleaning them is worthwhile, but it does not change whether moving the work saves money, which is what the approval rests on."
+    },
+    {
+      "id": "gen-2026-11-30-b-04",
+      "domainId": "domain-2",
+      "taskId": "2.2",
+      "skillId": "2.2.5",
+      "type": "single",
+      "text": "A law firm pays for its generative AI contract assistant under consumption-based pricing. Over three months, the number of lawyers who use the assistant and the number of requests that they send stayed the same, but the monthly charge rose by 60%.\n\nWhich change MOST likely explains the increase?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The firm kept the assistant available to its lawyers outside office hours."
+        },
+        {
+          "id": "B",
+          "text": "The firm shortened the maximum length of the answers that the assistant gives."
+        },
+        {
+          "id": "C",
+          "text": "The firm gave each lawyer a named account in place of a shared team login."
+        },
+        {
+          "id": "D",
+          "text": "The firm's new prompt template attaches full reference documents to each request."
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "explanation": "A: Longer availability raises the cost when a company pays for capacity by the hour, which is instance-based pricing. Under consumption-based pricing, an assistant that is available but receives no additional requests processes no additional text, so the charge does not change.\n\nB: Under consumption-based pricing, the text that the model returns is counted as well as the text that is sent to it. Shorter answers mean fewer tokens for each request, so this change would lower the charge, not raise it.\n\nC: The number of accounts drives the cost under seat-based pricing, where the company pays a fee for each user. Under consumption-based pricing, the same lawyers sending the same number of requests cost the same however their accounts are set up.\n\nD: Tokens are how the amount of text is counted, and under consumption-based pricing they are what the firm pays for. Attaching full reference documents makes the input for every request much longer, so each request uses more tokens even though the number of requests is unchanged. An unnecessarily long prompt is a recurring charge."
+    },
+    {
+      "id": "gen-2026-11-30-b-06",
+      "domainId": "domain-2",
+      "taskId": "2.2",
+      "skillId": "2.2.4",
+      "type": "single",
+      "text": "Two months ago, a building-supplies distributor launched an AI tool that recommends products for its sales representatives to offer. The effect on revenue will not be measurable for three more quarters. The finance director asks for a measure that shows now whether the initiative is likely to succeed.\n\nWhich measure should the company report?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The share of sales representatives who use the tool each week."
+        },
+        {
+          "id": "B",
+          "text": "The share of the approved budget that the initiative has spent."
+        },
+        {
+          "id": "C",
+          "text": "The number of recommendations that the tool has generated."
+        },
+        {
+          "id": "D",
+          "text": "The number of sales representatives who completed the tool's training."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "explanation": "A: A leading indicator is an early signal that predicts the final outcome. Adoption is one of the main ones: whether the people the solution was built for are actually using it. Low adoption predicts a weak result however good the tool is, and it can be measured now, while there is still time to adjust.\n\nB: Spending shows how much money has gone into the initiative. It does not predict whether the initiative will succeed. A project can be exactly on budget while nobody uses what it delivered.\n\nC: The tool generates recommendations whether or not anyone acts on them. The count shows that the tool is running. It does not show that representatives use what it produces, which is the signal that predicts the revenue result.\n\nD: Training completion shows that representatives were prepared to use the tool. It is a record of an activity, and people who complete training do not necessarily change how they work. Weekly use shows whether they did."
+    },
+    {
+      "id": "gen-2026-11-30-b-08",
+      "domainId": "domain-2",
+      "taskId": "2.2",
+      "skillId": "2.2.5",
+      "type": "single",
+      "text": "A charity is adding a generative AI feature that helps staff draft grant applications. Staff will use the feature heavily in the weeks before funding deadlines and rarely at other times. The charity cannot predict how many staff will use it or how heavily.\n\nWhich pricing structure BEST fits this usage pattern?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Instance-based pricing, with capacity that runs throughout the year."
+        },
+        {
+          "id": "B",
+          "text": "Seat-based pricing, with a seat for each member of staff who may use the feature."
+        },
+        {
+          "id": "C",
+          "text": "Consumption-based pricing, with charges for the text that the feature processes."
+        },
+        {
+          "id": "D",
+          "text": "Instance-based pricing, with capacity that is switched on before each deadline."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "explanation": "A: Instance-based pricing charges for capacity for as long as it runs, whether or not anyone uses it. It suits steady, continuous workloads. Here the capacity would sit idle between deadlines while the charity kept paying for it.\n\nB: Seat-based pricing charges a fee for each user. It suits a known group of people who use a tool regularly. The charity does not know who its users will be, and it would pay for every seat in the months when staff rarely use the feature.\n\nC: Under consumption-based pricing, the cost follows usage: the charity pays for the text that is sent to the model and returned. The cost rises before deadlines and falls to almost nothing in quiet periods, and the charity does not need to forecast how many staff will use the feature.\n\nD: Running capacity only around deadlines avoids paying for the quiet months. However, the charity must still decide in advance how much capacity to run, and it cannot predict the demand. It would pay for capacity that is too large or run short when staff need the feature most."
     }
   ]
 }

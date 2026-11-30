@@ -1530,6 +1530,191 @@
         "B"
       ],
       "explanation": "A: Red-team testing during the pilot is a useful control, but it finds problems after the model, instructions and data handling are built, and while children are already using the tutor. Fixes at that point mean rework, and the parents' consent forms will already have described the tutor's data handling.\n\nB: Responsible AI works best when it shapes decisions as they are made. In this plan the model and its instructions are fixed in the first two weeks, and parents are told in week 6 what the tutor does with their children's data. Setting age-appropriate content and data-retention requirements at the start lets them act as selection criteria and design inputs, so the consent forms describe settled choices and the week-13 review confirms rather than discovers.\n\nC: Holding the pilot until a review is done protects pupils, which makes this the most cautious option. But the review would still come after the model is chosen and the features are built, so any problem it finds means rework and further delay, and the consent forms would still go out before the review.\n\nD: A self-assessment in week 8 brings responsible AI forward, but by then the model, instructions and lesson connections are built and the consent forms have gone out. It is a check on finished work, not an input to the design decisions made earlier."
+    },
+    {
+      "id": "gen-2026-11-30-b-09",
+      "domainId": "domain-3",
+      "taskId": "3.1",
+      "skillId": "3.1.1",
+      "type": "single",
+      "text": "A freight company uses an AI system to read supplier invoices and extract the amounts to pay. The system is accurate on typed invoices in standard layouts. When an invoice is handwritten, scanned at an angle or laid out in an unusual way, the system returns wrong amounts without any warning.\n\nWhich responsible AI dimension does this raise MOST directly?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Explainability"
+        },
+        {
+          "id": "B",
+          "text": "Privacy and security"
+        },
+        {
+          "id": "C",
+          "text": "Safety"
+        },
+        {
+          "id": "D",
+          "text": "Veracity and robustness"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "explanation": "A: Explainability concerns having mechanisms to understand why a system produced a particular output. An explanation would help someone investigate a wrong amount, but the problem described is that the amounts are wrong on some invoices, not that correct amounts cannot be accounted for.\n\nB: Privacy and security concerns obtaining, using and managing data appropriately. Invoices contain business information, but nothing in the scenario suggests that the data is mishandled or exposed.\n\nC: Safety concerns blocking harmful output and misuse, such as a system that can be pushed into producing damaging content. Wrong amounts do cost money, but the cause here is how the system handles certain inputs, which is a different dimension.\n\nD: Veracity and robustness concerns achieving correct outputs for both expected and unexpected inputs. The question is whether the system holds up when the input is unusual or malformed, not only when conditions are ideal. This system is correct on standard invoices and wrong on the others."
+    },
+    {
+      "id": "gen-2026-11-30-b-10",
+      "domainId": "domain-3",
+      "taskId": "3.1",
+      "skillId": "3.1.2",
+      "type": "single",
+      "text": "An airline's maintenance division uses an AI system to decide whether a reported defect can wait until the next scheduled check. The system's decisions are applied automatically, and it has cut aircraft turnaround time by 20%. Twice this year, it deferred a defect that should have grounded the aircraft. The airline wants to keep using the system.\n\nWhat should the airline do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Have engineers audit a sample of deferrals each week, and correct the system when the audit finds errors."
+        },
+        {
+          "id": "B",
+          "text": "Require a licensed engineer to confirm each deferral before the aircraft is released for its next flight."
+        },
+        {
+          "id": "C",
+          "text": "Allow the system to defer a defect only when its confidence is above a threshold that the airline sets."
+        },
+        {
+          "id": "D",
+          "text": "Retrain the system on a wider set of past defects so that wrong deferrals become less frequent."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "explanation": "A: A weekly audit finds wrong deferrals after the aircraft has already flown. It helps the airline improve the system over time, but it does not stop a consequential decision from taking effect.\n\nB: The tension is speed against safety, and physical safety makes safety the goal that cannot be traded away. Where the conflict is speed against safety, the intervention is oversight: a human review before a consequential action takes effect. The airline keeps the system and accepts some cost in speed to close the safety gap.\n\nC: A confidence threshold reduces the number of risky deferrals, but the system still decides alone. A model can be confident and wrong, and no person stands between its decision and the aircraft. The control is automated where the situation calls for human judgment.\n\nD: Retraining may reduce the error rate, but no model is right every time. The wrong deferrals that remain would still be applied automatically, and in this setting a single one can be serious. Retraining improves the system without adding the missing oversight."
+    },
+    {
+      "id": "gen-2026-11-30-b-11",
+      "domainId": "domain-3",
+      "taskId": "3.1",
+      "skillId": "3.1.4",
+      "type": "single",
+      "text": "An online marketplace uses an AI system to decide refund disputes between buyers and sellers, about 30,000 each month. Most decisions are correct, but wrong decisions have reached users in disputes of every size. The company wants to catch wrong decisions in advance and keep most of the time that the system saves.\n\nWhich safeguard BEST meets these requirements?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Send the highest-value disputes to a specialist before a decision is issued."
+        },
+        {
+          "id": "B",
+          "text": "Send a random one in ten disputes to a specialist before a decision is issued."
+        },
+        {
+          "id": "C",
+          "text": "Send disputes in which the system reports low confidence to a specialist before a decision is issued."
+        },
+        {
+          "id": "D",
+          "text": "Send the disputes that specialists choose to check to a specialist before a decision is issued."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "explanation": "A: Transaction value is a valid escalation criterion when the concern is the size of the loss from a wrong decision. Here the wrong decisions occur in disputes of every size, so reviewing only the largest ones would miss most of them.\n\nB: Random selection keeps the workload low, but it reviews one case in ten without regard to where errors are likely. About nine in ten wrong decisions would still be issued.\n\nC: Escalation criteria are stated conditions under which the system stops and hands a case to a person, such as low confidence. Low confidence marks the cases in which the system is most likely to be wrong, so this criterion puts human review where errors concentrate and lets the confident majority go straight through.\n\nD: Leaving the choice to specialists means that escalation depends on whoever happens to be watching. Human review is not a safeguard until someone has written down when the human is required. Specialists also cannot know which of 30,000 decisions deserve a check without a criterion to guide them."
+    },
+    {
+      "id": "gen-2026-11-30-b-12",
+      "domainId": "domain-3",
+      "taskId": "3.2",
+      "skillId": "3.2.3",
+      "type": "single",
+      "text": "A travel company plans to move its customer assistant from servers that it runs itself to Amazon Bedrock. The risk committee asks how security responsibilities will be divided after the move.\n\nUnder the AWS shared responsibility model, which statement is correct?",
+      "options": [
+        {
+          "id": "A",
+          "text": "AWS secures the infrastructure that runs the service. The company secures its data and configures who has access."
+        },
+        {
+          "id": "B",
+          "text": "AWS secures the infrastructure and configures who has access. The company secures its data."
+        },
+        {
+          "id": "C",
+          "text": "AWS secures the infrastructure and the data that is sent to the service. The company configures who has access."
+        },
+        {
+          "id": "D",
+          "text": "AWS secures the data centers. The company secures its data and maintains the software that hosts the models."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "explanation": "A: The AWS shared responsibility model divides security duties between AWS and the customer. AWS is responsible for security of the cloud, which is the infrastructure that runs the services. The customer is responsible for security in the cloud, which includes its data and how it configures what it uses, including access.\n\nB: AWS provides the means to control access, but it does not decide who in the company may use the assistant or see customer data. Configuring access is part of how the customer sets up the service, so it stays with the company.\n\nC: The company keeps control of its own content. Deciding what customer data the assistant uses and how that data is protected remains the company's job, even though the data is processed on infrastructure that AWS secures.\n\nD: With a managed service, AWS operates and maintains the infrastructure, including the software that hosts the models. The company no longer does the work that it did on its own servers. Its share is its data and its configuration."
+    },
+    {
+      "id": "gen-2026-11-30-b-13",
+      "domainId": "domain-3",
+      "taskId": "3.2",
+      "skillId": "3.2.3",
+      "type": "multiple",
+      "text": "A clinic network uses a managed AI service on AWS to summarize appointment notes that contain patient information. The compliance officer is listing the security duties that stay with the clinic network under the AWS shared responsibility model.\n\nWhich duties belong on the list? (Choose TWO.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Deciding which staff may read the patient notes and the summaries."
+        },
+        {
+          "id": "B",
+          "text": "Protecting the buildings and hardware that run the AI service."
+        },
+        {
+          "id": "C",
+          "text": "Responding to security incidents that affect the AI service itself."
+        },
+        {
+          "id": "D",
+          "text": "Turning on and setting up the safeguards that the service offers for sensitive details."
+        },
+        {
+          "id": "E",
+          "text": "Keeping the software that underlies the managed service up to date."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "explanation": "A: The customer is responsible for security in the cloud, which includes its data and who may use it. Deciding which staff can read patient notes and summaries is the clinic network's duty. AWS does not know who in the clinic network should see patient information.\n\nB: Physical protection of facilities and hardware is part of security of the cloud, which is the responsibility of AWS. The clinic network has no access to them and no duty to protect them.\n\nC: AWS is responsible for incidents that concern the service itself. The clinic network is responsible for incidents on its own side, such as misuse of one of its staff accounts, but not for the service's own security.\n\nD: The customer is responsible for how it configures the services that it uses. A managed AI service can offer safeguards, such as masking or blocking sensitive information, but the clinic network must choose them and set them up for its own data.\n\nE: With a managed service, AWS operates and maintains the software that underlies the service. The clinic network uses the service and does not maintain what is underneath it."
+    },
+    {
+      "id": "gen-2026-11-30-b-14",
+      "domainId": "domain-3",
+      "taskId": "3.2",
+      "skillId": "3.2.1",
+      "type": "single",
+      "text": "A manufacturer uses AI in several business units. Its board wants a structured way to organize, across the whole organization, how AI risk is managed, which policies apply to AI use and who is accountable for them.\n\nWhich AWS resource is designed for this purpose?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The AWS shared responsibility model"
+        },
+        {
+          "id": "B",
+          "text": "The People perspective of the AWS Cloud Adoption Framework (AWS CAF)"
+        },
+        {
+          "id": "C",
+          "text": "The Security perspective of the AWS Cloud Adoption Framework (AWS CAF)"
+        },
+        {
+          "id": "D",
+          "text": "The Governance perspective of the AWS Cloud Adoption Framework (AWS CAF)"
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "explanation": "A: The AWS shared responsibility model divides security duties between AWS and the customer. It does not organize responsibilities inside the customer's own organization, such as how risk is managed across business units or who is accountable for a policy.\n\nB: The People perspective covers organizational change management, skills development and workforce readiness. It helps the organization prepare its people for AI. Risk management and policy sit elsewhere in the framework.\n\nC: The Security perspective deals with protecting data and workloads. Security is one area that policy must cover, but managing AI risk, setting policy and assigning accountability for it belong to a different perspective.\n\nD: AWS CAF organizes cloud and AI adoption into six perspectives: Business, People, Governance, Platform, Security and Operations. The Governance perspective is where accountability, risk management and policy for AI belong. It is the framework that organizes governance responsibility across an organization."
     }
   ]
 }

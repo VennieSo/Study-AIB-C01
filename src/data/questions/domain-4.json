@@ -2325,6 +2325,401 @@
         "E"
       ],
       "explanation": "A: One month of matching invoices at a new garage is a thin basis for removing the only human check, especially at franchised garages whose parts data the assistant has never used. The adviser's check is what kept errors away from customers in the pilot, and it should stay until performance is shown across the wider estate.\n\nB: Pilot results hold only for the conditions in which they were measured. The assistant's estimates depend on parts and labour data, and the franchised garages hold that data in a different system from another supplier. Testing at a few franchised garages first shows whether estimates stay accurate on that data before 120 garages depend on it.\n\nC: Volunteer champions can help adoption, but making every garage find one before it joins would stall the rollout on a condition many garages may never meet. Champions support adoption; they do not protect continuity or performance at scale.\n\nD: Tone and style can be set through prompt instructions for each brand, which is the recommended first step before fine-tuning. Four fine-tuned copies would each need training data, testing and upkeep, multiplying cost and maintenance at the moment of scaling, and they do nothing about the catalogue difference.\n\nE: Under consumption-based pricing, costs grow with use, and the chain is going from 20 garages to 300, including garages on a different data system that may use the assistant differently. A single account-wide figure cannot show which garages drive cost. Tagging usage, for example through application inference profiles in Amazon Bedrock, lets Cost Explorer group costs by garage group, so the chain can see each wave's cost against its benefit as it goes live."
+    },
+    {
+      "id": "gen-2026-11-30-01",
+      "domainId": "domain-4",
+      "taskId": "4.1",
+      "skillId": "4.1.1",
+      "type": "single",
+      "text": "A logistics company rates its readiness for a customer-facing AI assistant on five dimensions, each from 1 (weak) to 5 (strong). Leadership alignment, data quality and technical infrastructure score 5, cultural preparedness scores 4, and governance frameworks score 1. The program lead reports an average of 4.0, above the 3.5 that the company set as its threshold to proceed.\n\nHow should the company interpret this assessment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The company is ready to proceed, because the average passes the threshold that it set in advance."
+        },
+        {
+          "id": "B",
+          "text": "The company is not ready, because its weakest dimension limits readiness whatever the other scores are."
+        },
+        {
+          "id": "C",
+          "text": "The assessment is inconclusive, because readiness cannot be judged until the company's maturity stage is known."
+        },
+        {
+          "id": "D",
+          "text": "The scores should be weighted by their importance to this use case and then compared with the threshold."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "explanation": "A: Applying a threshold that was agreed in advance is disciplined, but the threshold is applied to an average, and readiness is not a single averaged score. Four strong dimensions do not make up for a missing one. The average of 4.0 hides the gap that matters most for a customer-facing assistant.\n\nB: Readiness is limited by its weakest dimension, not averaged across the dimensions. The governance score of 1 blocks a customer-facing launch even though the other four scores are high. Without policies for risk, accountability and compliance, the assistant carries uncontrolled risk.\n\nC: Maturity and readiness answer different questions. Maturity describes how far along the company is; readiness asks whether it can succeed at the next step. The five dimension scores are enough to judge readiness for this assistant without first placing the company on a maturity model.\n\nD: Weighting makes the score fit the use case better, but a weighted average is still an average. It lets strong dimensions offset a weak one, so a governance score of 1 could still be outvoted. The dimensions work together, and the weakest one sets the limit."
+    },
+    {
+      "id": "gen-2026-11-30-02",
+      "domainId": "domain-4",
+      "taskId": "4.1",
+      "skillId": "4.1.1",
+      "type": "single",
+      "text": "A holding company will choose one of two subsidiaries to roll out an AI demand forecasting tool first. Each subsidiary rated its readiness on the same five dimensions from 1 to 5. Subsidiary X scored 5 on four dimensions and 1 on data quality. Subsidiary Y scored 3 on all five dimensions.\n\nWhich subsidiary is more ready, and why?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Subsidiary X, because its total score of 21 is higher than Subsidiary Y's total of 15."
+        },
+        {
+          "id": "B",
+          "text": "Subsidiary X, because four strong dimensions can carry the rollout while data quality is improved."
+        },
+        {
+          "id": "C",
+          "text": "Subsidiary Y, because its weakest dimension is stronger than Subsidiary X's weakest dimension."
+        },
+        {
+          "id": "D",
+          "text": "Subsidiary Y, because evenly balanced scores show a more advanced stage of AI maturity."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "explanation": "A: A total or an average treats the dimensions as interchangeable, and they are not. Subsidiary X's higher total hides a data quality score of 1. The comparison turns on each subsidiary's lowest score, not on the sum.\n\nB: Strength in other dimensions cannot stand in for data. A forecasting tool that learns from poor data produces poor forecasts however well the rest of the organization is prepared. Subsidiary X is blocked until the data gap is closed.\n\nC: Readiness is limited by its weakest dimension, not averaged. Subsidiary Y's lowest score is 3. Subsidiary X's lowest score is 1, on the dimension that a forecasting tool depends on most. Subsidiary Y has no dimension that blocks its rollout in the way that data quality blocks Subsidiary X.\n\nD: Subsidiary Y is the more ready, but balanced scores say nothing about maturity. Maturity describes how far along an organization is, judged by what it has done with AI. Readiness asks whether it can succeed at the next step. These ratings measure readiness only."
+    },
+    {
+      "id": "gen-2026-11-30-03",
+      "domainId": "domain-4",
+      "taskId": "4.1",
+      "skillId": "4.1.2",
+      "type": "single",
+      "text": "A media company has four recommendation models in production across two business units, a repeatable process for deploying models, and reports that track their business value. Its next step is a generative AI writing assistant for all 3,000 staff. In a staff survey, most employees say that AI threatens their jobs and that they avoid the AI tools they already have. The CEO says that the company's track record shows it is ready.\n\nWhich statement BEST describes the company?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It is far along in maturity, but a gap in cultural preparedness means that it is not ready for this step."
+        },
+        {
+          "id": "B",
+          "text": "It is far along in maturity, and that track record shows that it has met the conditions for this step."
+        },
+        {
+          "id": "C",
+          "text": "It is still at the experimentation stage, because its models serve only two of its business units."
+        },
+        {
+          "id": "D",
+          "text": "It is far along in maturity, and the survey shows only that staff will need training on the assistant."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "explanation": "A: Maturity asks how far along the company is. Readiness asks whether it can succeed at the next step. Production models, a repeatable deployment process and value reporting place the company well along in maturity. The next step depends on 3,000 employees choosing to use an assistant, and the survey shows a workforce that avoids AI. That cultural gap blocks this step.\n\nB: The maturity assessment is right, but maturity does not prove readiness. Past success came from models that a few teams built and ran. A writing assistant succeeds only if staff use it, and readiness is limited by its weakest dimension, which here is cultural preparedness.\n\nC: Experimentation means that pilots run in controlled settings and success is measured by learning. This company has moved proven models into production, deploys them through a repeatable process and measures their business value. That is beyond experimentation, even though not every business unit uses AI yet.\n\nD: The maturity assessment is right, but the survey does not describe a skills gap. Employees say that AI threatens their jobs and that they avoid tools they already have. Training shows people how to use a tool. It does not make them willing to, so the gap is cultural preparedness."
+    },
+    {
+      "id": "gen-2026-11-30-06",
+      "domainId": "domain-4",
+      "taskId": "4.1",
+      "skillId": "4.1.1",
+      "type": "single",
+      "text": "A hotel group uses the AWS Cloud Adoption Framework (AWS CAF) to organize its AI readiness assessment. The program lead has set up workstreams for four of the framework's perspectives: Business, People, Platform and Security. She wants a workstream for each remaining perspective so that the assessment covers the whole framework.\n\nWhich workstreams should she add?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Data and Culture"
+        },
+        {
+          "id": "B",
+          "text": "Leadership and Technology"
+        },
+        {
+          "id": "C",
+          "text": "Governance and Operations"
+        },
+        {
+          "id": "D",
+          "text": "Strategy and Compliance"
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "explanation": "A: Data quality and cultural preparedness are readiness dimensions, and both matter, but they are not AWS CAF perspectives. Within AWS CAF, data topics sit mainly in the Platform and Governance perspectives, and culture sits in the People perspective.\n\nB: Leadership alignment and technical infrastructure are also readiness dimensions rather than AWS CAF perspectives. The framework covers them through the Business and People perspectives and through the Platform perspective.\n\nC: AWS CAF organizes adoption planning across six perspectives: Business, People, Governance, Platform, Security and Operations. With four already assigned, Governance and Operations remain. Using all six lets the hotel group find readiness gaps across every area in one structured assessment.\n\nD: Strategy and compliance are real concerns, but AWS CAF does not name them as perspectives. Strategy belongs to the Business perspective, and compliance is handled within the Governance and Security perspectives."
+    },
+    {
+      "id": "gen-2026-11-30-08",
+      "domainId": "domain-4",
+      "taskId": "4.2",
+      "skillId": "4.2.3",
+      "type": "single",
+      "text": "Two engineers ran a pilot AI document classifier on an environment that they set up for the test. The pilot met its targets. The steering committee now asks the company's AI strategist whether the platform can support a rollout to 40 offices.\n\nWhich response fits the strategist's role?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Explain that platform readiness is a technical matter, and base the recommendation on the business case and the pilot's results."
+        },
+        {
+          "id": "B",
+          "text": "Compare the managed AI services that are available, and recommend the architecture that the 40 offices should use."
+        },
+        {
+          "id": "C",
+          "text": "Confirm that the platform is ready, because the pilot met its targets on the environment that the engineers built."
+        },
+        {
+          "id": "D",
+          "text": "Ask the engineers whether the platform can carry 40 offices and be supported in production, and report the gaps."
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "explanation": "A: Designing the platform is a technical matter, but assessing whether it will hold is part of the strategist's role. A recommendation that rests only on the business case and the pilot can commit budget to a rollout that the platform cannot carry.\n\nB: Choosing services and recommending an architecture is solution design, which belongs to the technical team. The strategist judges whether the foundation is adequate. The strategist does not design it.\n\nC: Infrastructure that supports a pilot does not automatically support an enterprise deployment. An environment that two engineers set up for a test says little about the workload from 40 offices or about monitoring and support once the tool is live.\n\nD: The strategist assesses infrastructure readiness by asking a few questions well and escalating them to the technical team. Here the questions are whether the foundation can carry the workload of 40 offices and whether it can be operated once live. The strategist then reports the gaps so that the committee decides with them in view."
+    },
+    {
+      "id": "gen-2026-11-30-09",
+      "domainId": "domain-4",
+      "taskId": "4.2",
+      "skillId": "4.2.3",
+      "type": "single",
+      "text": "A publisher finished moving its business applications to the cloud last year. The environment runs the company's website, subscription billing and finance systems reliably. The CIO tells the board that the company is therefore ready to build and run machine learning (ML) models that predict subscriber cancellations.\n\nWhich assessment of the CIO's statement is MOST accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "It goes too far, because the migration shows readiness for business applications, and AI workloads need capabilities that must be assessed separately."
+        },
+        {
+          "id": "B",
+          "text": "It holds, and the company can confirm it by checking that its cloud agreement allows capacity to be added when the models need it."
+        },
+        {
+          "id": "C",
+          "text": "It goes too far, because the applications were migrated without AI in mind, and the migration should be revisited before any model is built."
+        },
+        {
+          "id": "D",
+          "text": "It holds for the environment, and what remains to be confirmed is whether the data team has the skills to build the models."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "explanation": "A: Cloud-ready is not the same as AI-ready. A cloud migration gives the company a modern environment for ordinary applications. Building and running ML models can need more, such as suitable compute, tooling to build and deploy models, and a place to experiment that is separate from production. A migration does not provide these by itself, so the company must check for them.\n\nB: Extra capacity is easy to obtain in the cloud, but capacity is only one requirement. More of the same general-purpose resources does not supply the specialized capabilities that building and deploying models needs. Checking the agreement would confirm the wrong thing.\n\nC: The statement does go too far, but the migration was not done wrongly. It did what it was meant to do for business applications, and they run reliably. The company needs to assess and add AI capabilities, not move its applications again.\n\nD: Skills matter, but this assumes that the environment is already adequate. That is the point that has not been checked. An environment built for a website, billing and finance may lack what ML work needs, however skilled the team is."
+    },
+    {
+      "id": "gen-2026-11-30-10",
+      "domainId": "domain-4",
+      "taskId": "4.2",
+      "skillId": "4.2.3",
+      "type": "multiple",
+      "text": "A parcel company plans an AI tool that sorts each night's incoming customer emails into queues for the next morning's service teams. Before the budget is committed, the company's AI strategist is asked whether the technology foundation is adequate for the initiative.\n\nWhich points should the strategist raise with the technical team to make that assessment? (Choose TWO.)",
+      "options": [
+        {
+          "id": "A",
+          "text": "Whether the platform can be monitored and supported once the tool is live."
+        },
+        {
+          "id": "B",
+          "text": "Whether a larger model would classify the emails more accurately."
+        },
+        {
+          "id": "C",
+          "text": "Whether the platform could support every AI workload that the company may want later."
+        },
+        {
+          "id": "D",
+          "text": "Whether the foundation can extend to more teams if the tool succeeds."
+        },
+        {
+          "id": "E",
+          "text": "Whether the platform can return each result within a fraction of a second."
+        }
+      ],
+      "correctOptionIds": [
+        "A",
+        "D"
+      ],
+      "explanation": "A: A production AI system needs monitoring, logging and a way to intervene. If the platform cannot support ongoing operation, the initiative is not deployable even if it can be built. This point is about whether the foundation will hold, so it belongs to the strategist's assessment.\n\nB: The choice of model is a design decision for the technical team. It affects how well the tool works, but it does not show whether the foundation under the tool is adequate.\n\nC: The point to raise is whether the platform can carry what this use case requires, not what the company might require someday. Judging the foundation against every possible future workload cannot be answered usefully and would hold back an initiative that the platform may support well.\n\nD: A tool that works will be asked to serve more teams. Knowing early whether the foundation extends, or whether success would mean rebuilding it, prevents a pilot that cannot become a product. Asking now is inexpensive. Finding out at the point of scaling is not.\n\nE: Response time matters when a use case needs an immediate answer. This tool works through each night's emails before the next morning, so a result within a fraction of a second is not something this workload requires. The assessment follows the demands of the use case."
+    },
+    {
+      "id": "gen-2026-11-30-11",
+      "domainId": "domain-4",
+      "taskId": "4.3",
+      "skillId": "4.3.4",
+      "type": "single",
+      "text": "For two years, a regional bank's executive committee has turned down every AI proposal. The minutes give the same reasons each time: the project could fail in public view, and the bank has never funded work without a predictable return. Staff surveys show that employees are curious about AI.\n\nWhich leadership intervention addresses this barrier?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Involve employees in designing an AI initiative, and have a local champion demonstrate its benefit in one function."
+        },
+        {
+          "id": "B",
+          "text": "State that early mistakes with AI tools are expected and that individual users will not be held responsible for them."
+        },
+        {
+          "id": "C",
+          "text": "Scope a small, bounded pilot whose stated goal is learning, so that a first attempt puts little at stake."
+        },
+        {
+          "id": "D",
+          "text": "Publish a communication plan that sets out the timeline, the expected outcomes and the effect on roles."
+        }
+      ],
+      "correctOptionIds": [
+        "C"
+      ],
+      "explanation": "A: Participation and a local champion's evidence are the intervention for resistance to change, where people are not persuaded that the change is worth its disruption. The employees here are curious, not resistant. The barrier sits with a committee that will not start anything.\n\nB: Explicit permission and cover are the intervention for fear of failure, where individuals fear personal consequences for a mistake with a new system. No system exists yet, and the minutes describe the organization avoiding visible failure, not users afraid of errors.\n\nC: The barrier is risk aversion: the organization avoids initiatives that could fail visibly. The intervention is to lower the stakes of a first attempt. A bounded pilot with an explicit learning goal makes a disappointing result an acceptable outcome, so that declining to proceed is no longer the safest choice.\n\nD: Transparent communication addresses workforce concerns about what AI means for people's roles. The workforce is not the obstacle here, and a message alone does not change what the committee is willing to fund."
+    },
+    {
+      "id": "gen-2026-11-30-12",
+      "domainId": "domain-4",
+      "taskId": "4.3",
+      "skillId": "4.3.4",
+      "type": "single",
+      "text": "A hospital gave its billing staff an AI tool that suggests billing codes. In feedback sessions, staff agree that the tool saves time, yet most still code every record by hand. Several say privately that they would rather be slow than be the person whose name is on a wrong code.\n\nWhich leadership intervention addresses this barrier?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ask the billing team to help decide how the tool is used, and have a respected coder show its results on the team's own records."
+        },
+        {
+          "id": "B",
+          "text": "Set a usage target for each member of the billing team, and review progress against the targets in team meetings."
+        },
+        {
+          "id": "C",
+          "text": "Provide further training on how the tool produces its suggestions and on how staff can verify them."
+        },
+        {
+          "id": "D",
+          "text": "Have leaders say openly that early errors are expected and that the program, not the user, answers for them."
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "explanation": "A: Participation and a local champion's evidence are the intervention for resistance to change, where people are not persuaded that the change is worth its disruption. The billing staff already agree that the tool saves time, so more evidence of the benefit answers a question that they are not asking.\n\nB: Targets raise usage figures by adding pressure. The staff are holding back because of what they expect a mistake to cost them, and a target adds a second personal exposure without removing the first.\n\nC: Training builds skill, but the staff do not say that they cannot use or check the tool. Their concern is what happens to them when a suggestion is wrong. Better-trained staff face the same consequence.\n\nD: The barrier is fear of failure: individuals fear personal consequences for a mistake with a new system. The intervention is explicit permission and cover. Leadership states that early errors are expected and that accountability sits with the initiative. This is a leadership behavior, and it changes what staff expect will happen to them."
+    },
+    {
+      "id": "gen-2026-11-30-13",
+      "domainId": "domain-4",
+      "taskId": "4.3",
+      "skillId": "4.3.5",
+      "type": "single",
+      "text": "A family-owned furniture manufacturer with 1,800 employees has never used AI. In a survey, most employees could not describe what AI does, and many expect it to replace their jobs. Leadership plans its first AI pilots next year and wants the workforce to support them. The budget covers one workforce development initiative now.\n\nWhich initiative is MOST appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Role-specific training for the production planners who will use the first pilot tool."
+        },
+        {
+          "id": "B",
+          "text": "A company-wide awareness program that gives all employees a basic, common understanding of AI."
+        },
+        {
+          "id": "C",
+          "text": "A hackathon in which volunteers from any department try AI tools on real problems."
+        },
+        {
+          "id": "D",
+          "text": "Responsible AI training for the legal and compliance staff who will review the pilots."
+        }
+      ],
+      "correctOptionIds": [
+        "B"
+      ],
+      "explanation": "A: Role-specific training is usually the most effective kind where a known skill gap affects people who are about to use a tool. The need here is earlier and broader. The whole workforce lacks basic understanding and fears AI, and training one group of planners leaves everyone else where they are.\n\nB: An organization with no AI literacy starts with company-wide awareness. The stated goal is workforce support for the pilots, and the survey shows the obstacles: no shared understanding and fear of job loss. An awareness program gives everyone the same vocabulary and reduces that fear. Role-specific training builds on it later.\n\nC: A hackathon generates ideas and energy among people who are already interested. It reaches volunteers, not the employees who are worried, and it assumes a basic familiarity with AI that this workforce does not yet have.\n\nD: Responsible AI training is important for anyone who builds, approves or relies on AI outputs, and the reviewers will need it. It does not address the wider workforce's lack of understanding, which is what stands between the company and support for its pilots."
+    },
+    {
+      "id": "gen-2026-11-30-14",
+      "domainId": "domain-4",
+      "taskId": "4.3",
+      "skillId": "4.3.5",
+      "type": "single",
+      "text": "An insurer's AI literacy plan has three parts: awareness sessions for all staff, tool training by role, and a responsible AI course. Underwriters will soon approve prices that an AI model recommends. To save money, the finance director wants to cut back the responsible AI course.\n\nWhich approach should the AI strategist recommend?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keep the course for staff who build, approve or rely on AI outputs, because gaps in this training create risk and not only slower adoption."
+        },
+        {
+          "id": "B",
+          "text": "Fold the course into the awareness sessions as a short module, because every employee should hear the same principles."
+        },
+        {
+          "id": "C",
+          "text": "Limit the course to the data science team, because the people who build the models control how the models behave."
+        },
+        {
+          "id": "D",
+          "text": "Limit the course to legal and compliance staff, because they are the people who interpret the company's obligations."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "explanation": "A: Responsible AI training is treated as its own track because its absence creates risk, where gaps in other AI literacy mostly slow adoption. It covers the principles, obligations and judgment calls that apply when AI informs a decision. It belongs with anyone who builds, approves or relies on AI outputs, which includes underwriters who approve recommended prices.\n\nB: Awareness sessions build a shared vocabulary for everyone, and a short module there is useful. It cannot prepare an underwriter to judge when a recommended price should be questioned or what obligations apply to the decision. Literacy is targeted by role because an approver needs more than a general audience does.\n\nC: Builders need the training, but so do the people who approve and rely on the outputs. An underwriter who signs off a price is making the decision that reaches the customer. Limiting the course to data scientists leaves the approvers unprepared.\n\nD: Legal and compliance staff interpret the obligations, but they are not present when an underwriter approves each price. The people who make and approve AI-informed decisions need to recognize the issues themselves."
+    },
+    {
+      "id": "gen-2026-11-30-15",
+      "domainId": "domain-4",
+      "taskId": "4.4",
+      "skillId": "4.4.6",
+      "type": "single",
+      "text": "A water utility piloted an AI tool that schedules field crews in one district, and the tool performed well. The utility will now replace manual dispatch with the tool in all 12 districts. Dispatch managers are concerned about the extra work of running two processes at once.\n\nWhich approach BEST protects the utility's operations during the change?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Switch all 12 districts on one date, add support staff for the first month, and review reported problems every day."
+        },
+        {
+          "id": "B",
+          "text": "Move a few districts at a time, switch each one fully on its start date, and retire manual dispatch there to avoid double work."
+        },
+        {
+          "id": "C",
+          "text": "Extend the pilot to a second district for six months, and then switch the remaining districts together if results hold."
+        },
+        {
+          "id": "D",
+          "text": "Move a few districts at a time, run manual dispatch beside the tool at first, and define how to revert."
+        }
+      ],
+      "correctOptionIds": [
+        "D"
+      ],
+      "explanation": "A: A single cutover spares dispatchers the double work, and support staff and daily reviews help find problems. However, if the tool fails at the new volume, all 12 districts are affected at once and manual dispatch is no longer running. Monitoring detects harm. It does not limit it.\n\nB: Staging limits how many districts a problem can reach, which is sound. But each district loses its manual process on the day it switches, so a failure there leaves no working fallback and no defined way back. The risk is that the tool fails after the old process has been retired.\n\nC: A longer pilot adds evidence, but the remaining ten districts would still switch together with no fallback. Two districts also do not test what changes at full scale, such as higher volume and more teams relying on the tool.\n\nD: A scaled system replaces a live business process, so that process must still work if the system fails. Staged rollout limits how much of the business each step can affect. Parallel running keeps manual dispatch available, and a defined way back makes it possible to revert. The double work that concerns the managers is real, but it is temporary and it is the cost of protecting continuity."
+    },
+    {
+      "id": "gen-2026-11-30-b-15",
+      "domainId": "domain-4",
+      "taskId": "4.4",
+      "skillId": "4.4.1",
+      "type": "single",
+      "text": "A cosmetics retailer follows the AWS Cloud Adoption Framework (AWS CAF) for its AI transformation. In the Envision phase, the retailer identified and prioritized AI opportunities that are tied to business outcomes.\n\nWhich activity belongs to the NEXT phase of AWS CAF?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Identify capability gaps across the framework's perspectives, and agree with stakeholders how to close them."
+        },
+        {
+          "id": "B",
+          "text": "Deliver the selected pilot initiatives in production to demonstrate their business value."
+        },
+        {
+          "id": "C",
+          "text": "Expand the production pilots to the scale that the business wants, and sustain the benefits."
+        },
+        {
+          "id": "D",
+          "text": "Run bounded proofs of concept to test which of the candidate use cases work."
+        }
+      ],
+      "correctOptionIds": [
+        "A"
+      ],
+      "explanation": "A: The AWS CAF transformation phases are Envision, Align, Launch and Scale. In the Align phase, the organization identifies capability gaps across the six perspectives and builds stakeholder alignment on how to address them. This follows Envision and comes before any pilot is delivered.\n\nB: Delivering pilot initiatives in production is the Launch phase, which is third. Launching before the Align phase means that gaps in areas such as governance, skills or platform are found only when they block a pilot.\n\nC: Expanding production pilots to the desired scale and sustaining the benefits is the Scale phase, which is last. There is nothing to expand until pilots are running in production.\n\nD: Many AI maturity models, and the exam guide's own example, name the second phase Experiment and describe it as bounded pilots and proofs of concept. That naming is valid for those models. The question asks about AWS CAF, whose second phase is Align. When a question names AWS CAF, use Envision, Align, Launch and Scale."
     }
   ]
 }
